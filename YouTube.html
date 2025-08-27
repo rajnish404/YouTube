@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>YouTube</title>
+    <link rel="stylesheet" href="YouTube.css">
+</head>
+<body>
+    <!-- Header -->
+    <div class="header">
+        <div class="header-left">
+            <button class="hamburger">☰</button>
+            <a href="#" class="logo">
+                <div class="youtube-logo"></div>
+                <span class="youtube-text">YouTube</span>
+                <span class="country-code">IN</span>
+            </a>
+        </div>
+        
+        <div class="header-center">
+            <div class="search-container">
+                <input type="text" class="search-input" placeholder="Search">
+                <button class="search-button">🔍</button>
+            </div>
+            <button class="mic-button">🎤</button>
+        </div>
+        
+        <div class="header-right">
+            <button class="create-btn">
+                <span>➕</span>
+                <span>Create</span>
+            </button>
+            <button class="header-icon">🔔</button>
+            <div class="profile-pic"></div>
+        </div>
+    </div>
+
+    <!-- Sidebar -->
+    <div class="sidebar">
+        <a href="#" class="sidebar-item active">
+            <div class="sidebar-icon">🏠</div>
+            <div class="sidebar-text">Home</div>
+        </a>
+        <a href="#" class="sidebar-item">
+            <div class="sidebar-icon">🩳</div>
+            <div class="sidebar-text">Shorts</div>
+        </a>
+        <a href="#" class="sidebar-item">
+            <div class="sidebar-icon">📺</div>
+            <div class="sidebar-text">Subscriptions</div>
+        </a>
+        <a href="#" class="sidebar-item">
+            <div class="sidebar-icon">👤</div>
+            <div class="sidebar-text">You</div>
+        </a>
+        <a href="#" class="sidebar-item">
+            <div class="sidebar-icon">⬇️</div>
+            <div class="sidebar-text">Downloads</div>
+        </a>
+    </div>
+
+    <!-- Main Content -->
+    <div class="main-content">
+        <!-- Category Chips -->
+        <div class="chips-container">
+            <button class="chip active">All</button>
+            <button class="chip">Data Structures</button>
+            <button class="chip">Music</button>
+            <button class="chip">AI</button>
+            <button class="chip">Live</button>
+            <button class="chip">Dramedy</button>
+            <button class="chip">Trailers</button>
+            <button class="chip">Podcasts</button>
+            <button class="chip">Air force</button>
+            <button class="chip">Mixes</button>
+            <button class="chip">Operating systems</button>
+            <button class="chip">Security hackers</button>
+        </div>
+
+        <!-- Videos Grid -->
+        <div class="videos-grid">
+            <!-- Git Tutorial Video -->
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail git-thumbnail">
+                        <div class="complete-badge">
+                            <span>✓</span>
+                            COMPLETE
+                        </div>
+                        <div class="git-content">
+                            <div class="git-logo">🔧</div>
+                            <div style="font-size: 32px; font-weight: bold; color: white;">git &</div>
+                            <div style="font-size: 48px;">🐙</div>
+                        </div>
+                        <div class="duration">1:12:40</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar avatar-kunal">K</div>
+                    <div class="video-details">
+                        <div class="video-title">Complete Git and GitHub Tutorial</div>
+                        <div class="channel-info">
+                            <span class="channel-name">Kunal Kushwaha</span>
+                            <span class="verified">✓</span>
+                        </div>
+                        <div class="video-stats">2.6M views • 4 years ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+
+            <!-- Biswa Comedy Video -->
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail biswa-thumbnail">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+                            <div style="font-size: 48px; font-weight: bold; color: white; text-shadow: 2px 2px 4px rgba(0,0,0,0.7);">BISWA</div>
+                            <div style="font-size: 24px; color: #ffeb3b; margin-top: 8px;">Ghar Ka Kaam</div>
+                            <div style="font-size: 14px; color: #fff; margin-top: 4px; opacity: 0.9;">STAND-UP COMEDY</div>
+                        </div>
+                        <div class="duration">11:09</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar avatar-biswa">B</div>
+                    <div class="video-details">
+                        <div class="video-title">Biswa Kalyan Rath | Ghar Ke Kaam | Stand Up Comedy</div>
+                        <div class="channel-name">Biswa Kalyan Rath</div>
+                        <div class="video-stats">1.4M views • 3 weeks ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+
+            <!-- NeetCode Video -->
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail neetcode-thumbnail">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+                            <div style="font-size: 42px; font-weight: bold; color: white;">NeetCode 150</div>
+                            <div style="font-size: 18px; color: #64b5f6; margin-top: 8px;">Pass Coding Interviews</div>
+                        </div>
+                        <div style="position: absolute; top: 20px; right: 20px; width: 40px; height: 40px; background: #1976d2; border-radius: 50%; display: flex; align-items: center; justify-content: center; color: white; font-size: 18px;">⚡</div>
+                        <div class="duration">38:57:11</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar avatar-freecodecamp">⚡</div>
+                    <div class="video-details">
+                        <div class="video-title">Neetcode 150 Course - All Coding Interview Questions Solved</div>
+                        <div class="channel-info">
+                            <span class="channel-name">freeCodeCamp.org</span>
+                            <span class="verified">✓</span>
+                        </div>
+                        <div class="video-stats">425K views • 7 months ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+
+            <!-- Additional placeholder videos for second row -->
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail" style="background: linear-gradient(135deg, #8B4513, #A0522D); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: bold;">
+                        FULL EPISODE
+                        <div class="duration">45:22</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar" style="background: linear-gradient(45deg, #8B4513, #A0522D); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 14px;">D</div>
+                    <div class="video-details">
+                        <div class="video-title">Documentary Series Episode</div>
+                        <div class="channel-name">Documentary Channel</div>
+                        <div class="video-stats">890K views • 1 week ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail" style="background: linear-gradient(135deg, #00BCD4, #0097A7); display: flex; align-items: center; justify-content: center; color: white; font-size: 18px; font-weight: bold;">
+                        Tech Tutorial
+                        <div class="duration">15:43</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar" style="background: linear-gradient(45deg, #00BCD4, #0097A7); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 14px;">T</div>
+                    <div class="video-details">
+                        <div class="video-title">Advanced Programming Tutorial</div>
+                        <div class="channel-name">Tech Tutorials</div>
+                        <div class="video-stats">1.2M views • 2 days ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+
+            <div class="video-card">
+                <div class="thumbnail-container">
+                    <div class="thumbnail leetcode-thumbnail">
+                        <div style="position: absolute; top: 50%; left: 50%; transform: translate(-50%, -50%); text-align: center;">
+                            <div style="font-size: 36px; font-weight: bold; color: white;">🔢 LeetCode</div>
+                            <div style="font-size: 24px; color: white; margin-top: 8px;">1493. Longest</div>
+                        </div>
+                        <div class="duration">12:15</div>
+                    </div>
+                </div>
+                <div class="video-info">
+                    <div class="channel-avatar" style="background: linear-gradient(45deg, #FF9800, #F57C00); display: flex; align-items: center; justify-content: center; color: white; font-weight: 600; font-size: 14px;">L</div>
+                    <div class="video-details">
+                        <div class="video-title">1493. Longest Subarray Problem Solution</div>
+                        <div class="channel-name">LeetCode Solutions</div>
+                        <div class="video-stats">156K views • 5 days ago</div>
+                    </div>
+                    <button class="more-btn">⋮</button>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
